@@ -2,5 +2,5 @@
 
 *   [Introduction](./introduction)
 *   [Commands](./commands)
-*   [Installation](https://github.com/Keith3895/NNS-BOT#introduction)
+*   [Installation](https://github.com/Keith3895/NNS-BOT#installation)
 <!-- *   [F.A.Q](./faq.md) -->
