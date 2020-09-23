@@ -14,11 +14,12 @@ The Bot supports multiple actions on Jira along with a nlp based chat feature. T
 - get summary of ticket.
 - create a bug on jira.
 - create a feature request of jira.
+- Search for the existing issues on JIRA.
 
 
 #### commands supported.
 
-* 🐞 **Jira**: `status`,`bug`,`feature`
+* 🐞 **Jira**: `status`,`bug`,`feature`,`assist`
 * 🖨️ **General**: `help`,`ping`
 
 [See the full commands list](/commands)

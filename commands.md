@@ -19,3 +19,4 @@ Here's the list of NNS-bot commands.
 | Name             | Description                                                       | Usage                          | Cooldown  |
 | ---------------- | ----------------------------------------------------------------- | ------------------------------ | --------- |
 | **Status**       | Gets the status and a summary of the bug/ticket that is raised on jira. | !nns.status [ticket-ref] | 3 seconds |
+| **Assist**       |  Searches for the issue/story/task raised on jira, If no issues found will ask user to raise a ticket on Jira | !nns.assist [description] or [ticket-ref] | 5 seconds |
